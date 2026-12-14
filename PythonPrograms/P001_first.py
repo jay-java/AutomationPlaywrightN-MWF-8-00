@@ -18,5 +18,9 @@ print(type(name))
 flag = True
 print(flag)
 
+i = float(input("enter value of i ="))
+print(i)
+print(type(i))
+
 
 
