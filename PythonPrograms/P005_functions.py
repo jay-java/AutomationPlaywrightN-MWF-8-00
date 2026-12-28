@@ -34,6 +34,18 @@ def getNum(num):
     print("num is coming when fun called = ",num)
     return num*num
 
+#in this functino parameters will consider as tuple
+def myFunName(*args):
+    for a in args:
+        print(a)
+    print(type(args))
+
+#in this functino parameters will consider as dictionary
+def funKwargs(**kwargs):
+    print(kwargs)
+    for k,v in kwargs.items():
+        print(k,v)
+
 myFun() #function calling
 add(10,20)
 userName("user's firstname","user's lastname")
@@ -47,3 +59,6 @@ print(r)
 num = int(input("enter a number"))
 res = getNum(num)
 print("square of num = ",res)
+
+myFunName(1,2,3,"python",2345.456)
+funKwargs(a = 1,name="python",contact = 968746541)
